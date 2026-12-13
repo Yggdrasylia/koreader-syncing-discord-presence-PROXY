@@ -16,7 +16,7 @@ const MONGO_URI = process.env.MONGODB_URI;
 
 // CHANGE YOU STATUS TEXT HERE :D
 const STATUS_TEMPLATE = process.env.STATUS_TEMPLATE || "Reading {title} ({percentage}%) • Last read: {timeText}";
-const STATUS_EMOJI = process.env.STATUS_EMOJI || "❤️"; // An Emoji at the start of the text, leave empty if you don't want an emoji.
+const STATUS_EMOJI = process.env.STATUS_EMOJI || "❅"; // An Emoji at the start of the text, leave empty if you don't want an emoji.
 
 // Don't change anything unless you know what you're doing beneath this line! ----------------------------------------------------------------------------------------------------------------------------------------------
 
